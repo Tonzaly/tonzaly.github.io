@@ -38,3 +38,12 @@ footer .wrap{padding:20px}
 .sticky-line{position:fixed;left:16px;right:16px;bottom:12px;text-align:center;box-shadow:0 4px 16px rgba(0,0,0,.25);z-index:9}
 @media(min-width:760px){.sticky-line{display:none}body{padding-bottom:0}h1{font-size:2.8rem}.avatar{width:140px;height:140px}}
 @media(max-width:520px){.hero-in{flex-direction:column;text-align:center}.cta{justify-content:center}}
+.thumb-img{display:block;width:100%;height:120px;object-fit:cover;object-position:top;border-radius:10px;margin-bottom:12px;border:1px solid #e3e9f3}
+.shots{display:grid;gap:20px}
+.shots figure{margin:0}
+.shots img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #d9e2f0}
+.shots figcaption{color:var(--muted);font-size:.92rem;margin-top:6px}
+.shots.m{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.feat{padding-left:1.2em}
+.back{display:inline-block;margin:16px 0 0;color:var(--blue);font-weight:500}
+.detail h2{margin-top:40px}
